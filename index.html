@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tishitu AI Tech Academy</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<header>
+
+<h1 class="logo">TISHITU AI TECH</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#faculty">Faculty</a>
+<a href="#register">Register</a>
+<a href="#login">Login</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Future of AI Learning</h2>
+
+<p>Master AI, Automation, Cybersecurity & Agentic Systems</p>
+
+<button onclick="scrollCourse()">Explore Courses</button>
+
+</section>
+
+
+<section id="about">
+
+<h2>About Company</h2>
+
+<p>
+Tishitu Tech Academy provides advanced AI and automation training
+for students who want to build real-world technology solutions.
+Our mission is to train future innovators in Artificial Intelligence,
+Cybersecurity and Digital Engineering.
+</p>
+
+</section>
+
+
+<section id="courses">
+
+<h2>Our Courses</h2>
+
+<div class="course-container">
+
+<div class="card">
+<h3>Agentic AI Development</h3>
+<p>Duration: 3 Months</p>
+<p>Start Date: July 2026</p>
+<p>Fee: ₹24,999</p>
+<button onclick="pay()">Enroll</button>
+</div>
+
+<div class="card">
+<h3>Cybersecurity & Ethical Hacking</h3>
+<p>Duration: 2 Months</p>
+<p>Fee: ₹19,999</p>
+<button onclick="pay()">Enroll</button>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="faculty">
+
+<h2>Instructor</h2>
+
+<div class="card">
+
+<h3>Dr. AI Research Mentor</h3>
+
+<p>
+12+ years experience in Artificial Intelligence,
+Machine Learning and Automation Systems.
+Trained 5000+ students globally.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="register">
+
+<h2>Register for Course</h2>
+
+<form id="registerForm">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email ID" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+
+<option>Select Course</option>
+<option>Agentic AI Development</option>
+<option>Cybersecurity</option>
+
+</select>
+
+<button type="submit">Register</button>
+
+</form>
+
+</section>
+
+
+<section id="login">
+
+<h2>Student Login</h2>
+
+<form>
+
+<input type="email" placeholder="Email">
+
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+</form>
+
+</section>
+
+
+<div class="chatbot">
+
+<h4>AI Assistant</h4>
+
+<div id="chatbox"></div>
+
+<input id="chatinput" placeholder="Ask something...">
+
+<button onclick="sendMsg()">Send</button>
+
+</div>
+
+
+<footer>
+
+<p>© 2026 Tishitu AI Tech Academy</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

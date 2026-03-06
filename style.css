@@ -1,0 +1,102 @@
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+#bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+color:cyan;
+}
+
+nav a{
+margin:15px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+button{
+padding:10px 20px;
+background:cyan;
+border:none;
+cursor:pointer;
+font-weight:bold;
+}
+
+section{
+padding:80px 40px;
+text-align:center;
+}
+
+.course-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.2);
+padding:30px;
+border-radius:15px;
+width:260px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px cyan;
+}
+
+input,select{
+display:block;
+margin:10px auto;
+padding:10px;
+width:250px;
+}
+
+.chatbot{
+position:fixed;
+bottom:20px;
+right:20px;
+width:250px;
+background:black;
+border:1px solid cyan;
+padding:10px;
+}
+
+#chatbox{
+height:150px;
+overflow:auto;
+background:#111;
+margin-bottom:10px;
+padding:5px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+}
